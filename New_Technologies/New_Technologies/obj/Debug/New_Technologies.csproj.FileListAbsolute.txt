@@ -1,0 +1,24 @@
+H:\УП\45\New Technologies\New_Technologies\New_Technologies\obj\Debug\New_Technologies.csproj.AssemblyReference.cache
+H:\УП\45\New Technologies\New_Technologies\New_Technologies\obj\Debug\New_Technologies.Properties.Resources.resources
+H:\УП\45\New Technologies\New_Technologies\New_Technologies\obj\Debug\New_Technologies.csproj.GenerateResource.cache
+H:\УП\45\New Technologies\New_Technologies\New_Technologies\obj\Debug\New_Technologies.csproj.CoreCompileInputs.cache
+H:\УП\45\New Technologies\New_Technologies\New_Technologies\bin\Debug\New_Technologies.exe.config
+H:\УП\45\New Technologies\New_Technologies\New_Technologies\bin\Debug\New_Technologies.exe
+H:\УП\45\New Technologies\New_Technologies\New_Technologies\bin\Debug\New_Technologies.pdb
+H:\УП\45\New Technologies\New_Technologies\New_Technologies\obj\Debug\New_Technologies.exe
+H:\УП\45\New Technologies\New_Technologies\New_Technologies\obj\Debug\New_Technologies.pdb
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.csproj.AssemblyReference.cache
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.csproj.GenerateResource.cache
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.exe
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.pdb
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.Properties.Resources.resources
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.csproj.CoreCompileInputs.cache
+H:\УП\New_Technologies\New_Technologies\bin\Debug\New_Technologies.exe.config
+H:\УП\New_Technologies\New_Technologies\bin\Debug\New_Technologies.exe
+H:\УП\New_Technologies\New_Technologies\bin\Debug\New_Technologies.pdb
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.LoginForm.resources
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.History.resources
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.Main.resources
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.Products.resources
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.AddEditProduct.resources
+H:\УП\New_Technologies\New_Technologies\obj\Debug\New_Technologies.GuestCatalog.resources

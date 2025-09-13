@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\\u0423\u041F\\New_Technologies\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{872305D6-16E5-43F0-A5FF-ED4B3694C328}|New_Technologies\\New_Technologies.csproj|h:\\\u0443\u043F\\new_technologies\\new_technologies\\loginhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{872305D6-16E5-43F0-A5FF-ED4B3694C328}|New_Technologies\\New_Technologies.csproj|solutionrelative:new_technologies\\loginhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872305D6-16E5-43F0-A5FF-ED4B3694C328}|New_Technologies\\New_Technologies.csproj|h:\\\u0443\u043F\\new_technologies\\new_technologies\\loginhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872305D6-16E5-43F0-A5FF-ED4B3694C328}|New_Technologies\\New_Technologies.csproj|solutionrelative:new_technologies\\loginhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872305D6-16E5-43F0-A5FF-ED4B3694C328}|New_Technologies\\New_Technologies.csproj|h:\\\u0443\u043F\\new_technologies\\new_technologies\\productsaddedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872305D6-16E5-43F0-A5FF-ED4B3694C328}|New_Technologies\\New_Technologies.csproj|solutionrelative:new_technologies\\productsaddedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872305D6-16E5-43F0-A5FF-ED4B3694C328}|New_Technologies\\New_Technologies.csproj|h:\\\u0443\u043F\\new_technologies\\new_technologies\\productsaddedit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872305D6-16E5-43F0-A5FF-ED4B3694C328}|New_Technologies\\New_Technologies.csproj|solutionrelative:new_technologies\\productsaddedit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872305D6-16E5-43F0-A5FF-ED4B3694C328}|New_Technologies\\New_Technologies.csproj|h:\\\u0443\u043F\\new_technologies\\new_technologies\\productsaddedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{872305D6-16E5-43F0-A5FF-ED4B3694C328}|New_Technologies\\New_Technologies.csproj|solutionrelative:new_technologies\\productsaddedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginHistory.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F\\New_Technologies\\New_Technologies\\LoginHistory.cs",
+              "RelativeDocumentMoniker": "New_Technologies\\LoginHistory.cs",
+              "ToolTip": "H:\\\u0423\u041F\\New_Technologies\\New_Technologies\\LoginHistory.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "New_Technologies\\LoginHistory.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:15:37.546Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginHistory.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\New_Technologies\\New_Technologies\\LoginHistory.cs",
+              "RelativeDocumentMoniker": "New_Technologies\\LoginHistory.cs",
+              "ToolTip": "H:\\\u0423\u041F\\New_Technologies\\New_Technologies\\LoginHistory.cs",
+              "RelativeToolTip": "New_Technologies\\LoginHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:15:35.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsAddEdit.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\New_Technologies\\New_Technologies\\ProductsAddEdit.Designer.cs",
+              "RelativeDocumentMoniker": "New_Technologies\\ProductsAddEdit.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F\\New_Technologies\\New_Technologies\\ProductsAddEdit.Designer.cs",
+              "RelativeToolTip": "New_Technologies\\ProductsAddEdit.Designer.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAYwCYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:00:05.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsAddEdit.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\New_Technologies\\New_Technologies\\ProductsAddEdit.cs",
+              "RelativeDocumentMoniker": "New_Technologies\\ProductsAddEdit.cs",
+              "ToolTip": "H:\\\u0423\u041F\\New_Technologies\\New_Technologies\\ProductsAddEdit.cs",
+              "RelativeToolTip": "New_Technologies\\ProductsAddEdit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T12:32:26.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsAddEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F\\New_Technologies\\New_Technologies\\ProductsAddEdit.cs",
+              "RelativeDocumentMoniker": "New_Technologies\\ProductsAddEdit.cs",
+              "ToolTip": "H:\\\u0423\u041F\\New_Technologies\\New_Technologies\\ProductsAddEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "New_Technologies\\ProductsAddEdit.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T12:18:53.786Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
